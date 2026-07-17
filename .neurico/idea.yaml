@@ -1,0 +1,53 @@
+idea:
+  title: Adaptive Mesh Refinement for Numerical Solutions of Partial Differential
+    Equations
+  domain: mathematics
+  hypothesis: 'Dynamically refined computational meshes that concentrate resolution
+    in regions of high solution gradient can achieve equivalent accuracy to uniform
+    fine meshes while reducing computational cost by at least 50% for problems with
+    localized features. This approach will demonstrate superior efficiency-accuracy
+    tradeoffs compared to static mesh methods.
+
+    '
+  background:
+    description: 'Many PDEs arising in physics and engineering exhibit solutions with
+      localized features such as shock waves, boundary layers, or singularities. Traditional
+      uniform mesh methods waste computational resources in smooth regions while potentially
+      under-resolving critical features. Adaptive mesh refinement (AMR) offers a systematic
+      approach to allocate computational effort where it is most needed, but requires
+      careful design of refinement criteria and error estimators.
+
+      '
+  methodology:
+    approach: Implement hierarchical AMR with posteriori error estimation for 2D elliptic
+      and parabolic PDEs, comparing performance against uniform mesh baselines
+    steps:
+    - Develop base solver using finite element method on quadrilateral meshes with
+      nested refinement capability
+    - Implement gradient-based and residual-based refinement indicators with configurable
+      thresholds
+    - Design coarsening strategy to remove unnecessary refinement as solution evolves
+    - 'Test on benchmark problems: Poisson equation with point source, heat equation
+      with moving front, and L-shaped domain problem'
+    - Measure computational cost (DOFs, iterations) versus solution error (L2 and
+      H1 norms) across refinement strategies
+    metrics:
+    - Ratio of DOFs (adaptive/uniform) for target accuracy levels
+    - L2 and H1 error norms relative to analytical or highly refined solutions
+    - Computational time and memory usage
+    - Convergence rates under mesh refinement
+  constraints:
+    compute: cpu_only
+    time_limit: 3600
+  metadata:
+    tags:
+    - numerical_analysis
+    - pde
+    - adaptive_methods
+    - finite_elements
+    - computational_efficiency
+    idea_id: adaptive_mesh_refinement_for_n_20260717_195224_692fae33
+    created_at: '2026-07-17T19:52:24.312618'
+    status: submitted
+    github_repo_name: adaptive_mesh_refinement_for_n_20260717_195224_692fae33
+    github_repo_url: https://github.com/jsun010105/adaptive_mesh_refinement_for_n_20260717_195224_692fae33
